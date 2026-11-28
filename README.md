@@ -6,6 +6,12 @@
 
 <p align="center"><b>See what's filling up your PC and your Android phone — and clean it up in a few clicks.</b></p>
 
+<p align="center">
+  <a href="https://github.com/thepentiumguy-dev/Pentium-Buddy/releases/latest/download/Pentium-Buddy-Setup.exe"><b>⬇ Download for Windows</b></a>
+  &nbsp;·&nbsp;
+  <a href="#-downloads">All downloads</a>
+</p>
+
 ---
 
 ## What is it?
@@ -55,13 +61,22 @@ It's the easy way to back up your phone's photos and videos before freeing up sp
 
 Scanning is fast too: reading a whole phone's storage takes **seconds**, where the normal connection can take many minutes.
 
+## 📦 Downloads
+
+| File | What it is |
+|---|---|
+| [**Pentium-Buddy-Setup.exe**](https://github.com/thepentiumguy-dev/Pentium-Buddy/releases/latest/download/Pentium-Buddy-Setup.exe) | Installer (recommended). Adds Pentium Buddy to your Start menu and desktop. |
+| [**Pentium-Buddy-Portable.exe**](https://github.com/thepentiumguy-dev/Pentium-Buddy/releases/latest/download/Pentium-Buddy-Portable.exe) | Portable version. No install, just double-click and run (great for a USB stick). |
+
+Works on Windows 10 and 11 (64-bit). Older versions and release notes are on the [Releases page](https://github.com/thepentiumguy-dev/Pentium-Buddy/releases).
+
+> Windows may show a SmartScreen warning the first time because the app isn't code-signed. Click **More info → Run anyway**.
+
 ## How to use it
 
 ### Install
 
-Download **`Pentium Buddy Setup.exe`** from the [Releases](../../releases) page and run it. A portable version (no install needed) is also available.
-
-> Windows may show a SmartScreen warning the first time because the app isn't code-signed. Click **More info → Run anyway**.
+Download [**Pentium-Buddy-Setup.exe**](https://github.com/thepentiumguy-dev/Pentium-Buddy/releases/latest/download/Pentium-Buddy-Setup.exe) and run it, or grab the portable version from [Downloads](#-downloads).
 
 ### Scan your PC
 
